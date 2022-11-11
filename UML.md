@@ -7,30 +7,14 @@
 
 $$I = \int_{3}^{5}(-x^2 + 8x -12)dx $$
 
-```math
-I = \int_{3}^{5}(-x^2 + 8x -12)dx \cong 7.33
-```
+$$I = \int_{0}^{2}3x^2dx $$
 
-```math
-I = \int_{0}^{2}3x^2dx \cong 8
-```
+$$I = \int_{-1}^{1}(x + 2x^2 - x^3 + 5x^4)dx $$33
 
-```math
-I = \int_{-1}^{1}(x + 2x^2 - x^3 + 5x^4)dx \cong 3.333
-```
+$$I = \int_{1}^{2}\frac{2x + 1}{x^2+x}dx $$
 
-```math
-I = \int_{1}^{2}\frac{2x + 1}{x^2+x}dx \cong 1.09861
-```
+$$I = \int_{0}^{1}e^xdx $$
 
-```math
-I = \int_{0}^{1}e^xdx \cong 1.71828
-```
+$$I = \int_{2}^{3}\frac{1}{\sqrt{x-1}}dx $$
 
-```math
-I = \int_{2}^{3}\frac{1}{\sqrt{x-1}}dx \cong 0.828427
-```
-
-```math
-I = \int_{0}^{1}\frac{1}{1 + x^2}dx \cong 0.785398
-```
+$$I = \int_{0}^{1}\frac{1}{1 + x^2}dx $$
